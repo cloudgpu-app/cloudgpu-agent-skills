@@ -70,6 +70,8 @@ MIT. See LICENSE. Model, dataset and third-party workflow licenses remain separa
 
 ## Explore and contribute
 
+- [GPU VRAM Calculator (100 models, no signup)](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4): estimate weights, KV cache, and QLoRA/LoRA/full fine-tune VRAM before renting (e.g. [DeepSeek R1](https://cloudgpu.app/vram/deepseek-r1?utm_source=github&utm_medium=github&utm_campaign=v4), [Llama 3.3 70B](https://cloudgpu.app/vram/llama-3-3-70b?utm_source=github&utm_medium=github&utm_campaign=v4), [Qwen3 32B](https://cloudgpu.app/vram/qwen3-32b?utm_source=github&utm_medium=github&utm_campaign=v4)).
+- [Rent a GPU](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4) · [Current Pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4) · [Live Inventory](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4)
 - [Compute Lab](https://cloudgpu.app/agent-lab/index.html): anonymous live-check link, interactive billing illustration and historical task evidence.
 - [CrewAI readiness example](examples/crewai-readiness/): an actual framework tool with no LLM call or GPU allocation.
 - [Distribution source](distribution/): static Hugging Face Space, technical DEV article and platform-specific publishing constraints.
